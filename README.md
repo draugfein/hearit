@@ -1,4 +1,4 @@
-# HearIt — KDE Plasma 6 Audio Loopback Widget
+# HearIt — KDE Plasma 6 Audio Loopback Widget (Made with AI)
 
 A lightweight KDE Plasma 6 taskbar widget that activates and deactivates audio loopback (`module-loopback` via PipeWire / PulseAudio) for any audio input device (such as an FM receiver, line-in, or microphone) to your sound output.
 
