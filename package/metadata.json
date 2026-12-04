@@ -1,0 +1,17 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "HearIt"
+      }
+    ],
+    "Category": "Multimedia",
+    "Description": "Toggle audio loopback from any input device to your sound output right from the KDE taskbar",
+    "Icon": "audio-input-microphone",
+    "Id": "org.hearit.loopback",
+    "Name": "HearIt Audio Loopback",
+    "Version": "1.0.0"
+  }
+}
